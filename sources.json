@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-09",
+  "note": "仅收录公开可访问的免费频道流（iptv-org / Free-TV），不含点播采集接口。",
+  "self_hosted": [
+    {
+      "name": "中文直播 · 中国大陆频道",
+      "file": "live-cn.m3u",
+      "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-cn.m3u",
+      "channels": 146,
+      "https": 41,
+      "upstream_raw": 164
+    },
+    {
+      "name": "中文直播 · 华语（按语言）",
+      "file": "live-zho.m3u",
+      "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-zho.m3u",
+      "channels": 207,
+      "https": 84,
+      "upstream_raw": 238
+    },
+    {
+      "name": "日本本地频道",
+      "file": "live-jp.m3u",
+      "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-jp.m3u",
+      "channels": 12,
+      "https": 8,
+      "upstream_raw": 18
+    },
+    {
+      "name": "24 小时电影频道",
+      "file": "channels-movie.m3u",
+      "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/channels-movie.m3u",
+      "channels": 628,
+      "https": 484,
+      "upstream_raw": 739
+    }
+  ],
+  "upstream": [
+    {
+      "name": "iptv-org 全量",
+      "url": "https://iptv-org.github.io/iptv/index.m3u"
+    },
+    {
+      "name": "中国大陆",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "name": "日本",
+      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+    },
+    {
+      "name": "华语·按语言",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+    },
+    {
+      "name": "电影频道",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+    },
+    {
+      "name": "经典老片",
+      "url": "https://iptv-org.github.io/iptv/categories/classic.m3u"
+    },
+    {
+      "name": "新闻",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u"
+    },
+    {
+      "name": "体育",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+    },
+    {
+      "name": "少儿",
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u"
+    },
+    {
+      "name": "Free-TV 画质优先精选",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    }
+  ],
+  "epg": "https://github.com/iptv-org/epg"
+}
