@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "仅收录公开可访问的免费频道流（iptv-org / Free-TV），不含点播采集接口。",
   "self_hosted": [
     {
@@ -30,9 +30,9 @@
       "name": "24 小时电影频道",
       "file": "channels-movie.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/channels-movie.m3u",
-      "channels": 644,
+      "channels": 647,
       "https": 485,
-      "upstream_raw": 756
+      "upstream_raw": 759
     }
   ],
   "upstream": [
