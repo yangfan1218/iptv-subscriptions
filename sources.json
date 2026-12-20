@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "仅收录公开可访问的免费频道流（iptv-org / Free-TV），不含点播采集接口。",
   "self_hosted": [
     {
@@ -7,7 +7,7 @@
       "file": "live-cn.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-cn.m3u",
       "channels": 146,
-      "https": 41,
+      "https": 42,
       "upstream_raw": 164
     },
     {
@@ -15,7 +15,7 @@
       "file": "live-zho.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-zho.m3u",
       "channels": 207,
-      "https": 84,
+      "https": 85,
       "upstream_raw": 238
     },
     {
@@ -30,8 +30,8 @@
       "name": "24 小时电影频道",
       "file": "channels-movie.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/channels-movie.m3u",
-      "channels": 660,
-      "https": 480,
+      "channels": 661,
+      "https": 479,
       "upstream_raw": 778
     }
   ],
