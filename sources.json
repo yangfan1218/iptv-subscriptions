@@ -6,17 +6,17 @@
       "name": "中文直播 · 中国大陆频道",
       "file": "live-cn.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-cn.m3u",
-      "channels": 146,
-      "https": 42,
-      "upstream_raw": 164
+      "channels": 148,
+      "https": 44,
+      "upstream_raw": 165
     },
     {
       "name": "中文直播 · 华语（按语言）",
       "file": "live-zho.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/live-zho.m3u",
-      "channels": 207,
-      "https": 85,
-      "upstream_raw": 238
+      "channels": 209,
+      "https": 87,
+      "upstream_raw": 239
     },
     {
       "name": "日本本地频道",
@@ -30,9 +30,9 @@
       "name": "24 小时电影频道",
       "file": "channels-movie.m3u",
       "url": "https://raw.githubusercontent.com/yangfan1218/iptv-subscriptions/main/channels-movie.m3u",
-      "channels": 671,
-      "https": 477,
-      "upstream_raw": 788
+      "channels": 649,
+      "https": 464,
+      "upstream_raw": 789
     }
   ],
   "upstream": [
